@@ -1,0 +1,1 @@
+I could write this helper in four lines, but my four lines get code review — its 600 transitive packages get an LGTM.

@@ -1,0 +1,7 @@
+# Build and run output
+/output/
+output/
+*.pyc
+__pycache__/
+.venv/
+.DS_Store
